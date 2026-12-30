@@ -26,7 +26,7 @@ int UserInfo(struct User users[150], int UserCount){
       users [UserCount].height = 1.85;
       UserCount++;
   for(i=0;i<UserCount;i++){
-     printf("User name: %s/n Age: %d/n Weight: %.2f kg/n Height: %.2f m/n",users[i].name,users[i].age, users [i].weight, users [i].height);
+     printf("User name: %s/n Age: %d/n Weight: %.2f kg\n Height: %.2f m\n",users[i].name,users[i].age, users [i].weight, users [i].height);
     }  
 return UserCount;
        }
