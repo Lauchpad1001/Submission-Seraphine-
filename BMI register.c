@@ -87,7 +87,7 @@ int main()
     scanf("%d",& choice);
    if(choice==1){
      printf("\nEnter name: ");
-     scanf("%s ",users[UserCount].name);
+     scanf("%s",users[UserCount].name);
      printf("\nEnter age: ");
      scanf("%d",&users[UserCount].age);
      printf("\nEnter weight: ");
@@ -98,7 +98,7 @@ int main()
      } else if(choice==2){
         char name [100];
         printf("Enter user name: ");
-        scanf("%s ", name);
+        scanf("%s", name);
         UserIndex=FindUser(users,UserCount,name);
          if(UserIndex==-1){
           printf("User name isn't found");
