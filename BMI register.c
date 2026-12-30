@@ -106,7 +106,7 @@ int main()
         printf("%.2f",BMI(weight,height));
          }
         } else if(choice==3){
-          UserInfo(User users,UserCount);
+          UserInfo(users,UserCount);
            } else if(choice==4){
                printf("Exiting");
                break;
